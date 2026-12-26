@@ -360,6 +360,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
 
 <br />
+- [SpecBridge](https://nsnbridge.com/developers) - Remote Streamable HTTP MCP server cross-referencing 103,172 commercial OEM and MIL-SPEC part numbers to 13-digit DoD/NATO NSNs, CAGE dossiers, BOM cost risk, and live SAM.gov solicitations.
 
 ## 🤝 <a name="ai-services"></a>AI Services
 
