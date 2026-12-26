@@ -358,6 +358,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://probe.dev/favicon.ico" height="14"/> [Probe.dev](https://mcp.probe.dev) - Professional media analysis and validation MCP server with FFprobe, MediaInfo, and comprehensive reporting capabilities
 - <img src="https://cdn.simpleicons.org/apple/7ED957" height="14"/> [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
+- <img src="https://nsnbridge.com/favicon.svg" height="14"/> [SpecBridge](https://nsnbridge.com/developers) - Cross-reference 103,000+ commercial OEM part numbers to 13-digit Defense Logistics Agency National Stock Numbers (NSNs), CAGE manufacturer dossiers, FLIS engineering specs, and live SAM.gov hardware solicitations via Streamable HTTP MCP (`https://nsnbridge.com/mcp`)
 
 <br />
 
